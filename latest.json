@@ -1,9 +1,9 @@
 {
-  "version": "2.74.0",
-  "notes": "ตั้งเวลาโพสต์ TikTok ใช้ระบบเดียวกับ TD FRAM VIP (มีวิธีสำรองอัตโนมัติ)",
-  "zip": "tdcut-app-2.74.0.zip",
-  "sha256": "db9b5e1b0415a520ac7cd5c15930be258143819a9925acc820f2d989829ae4b4",
-  "sig": "/Hox4YF5ZJxENHtbu9okHaInxcnISLxuI59cSvkcJ74WkmiXPTikIqrp+WB7c3UU5Tg9otMqDvY8IHgz3HUzDQ==",
+  "version": "2.75.0",
+  "notes": "กดปุ่มตั้งเวลา/ยืนยันโพสต์ด้วยขั้นตอนเดียวกับ TD FRAM VIP",
+  "zip": "tdcut-app-2.75.0.zip",
+  "sha256": "1ff40bfb1945f61285ddc4985bd1c7d8bb06dec1d6d95b71595e11bbb40fe709",
+  "sig": "8MIqoaNJ03RJOPbtn1rCgP+IArNhC3bP86R6w1wAlOBqfM9o6HyEYO4iEQYF7mSQP5ab/Y18Da5Mjo4pUt57BA==",
   "date": "2026-11-29",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
