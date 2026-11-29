@@ -1,9 +1,9 @@
 {
-  "version": "2.68.0",
-  "notes": "ปักตะกร้าแบบ TD FRAM VIP: แก้หาหน้าต่างสินค้าผิด (จับ footer) · ตัวเต็ม 2.68 คลิกเมาส์จริงที่ปุ่ม TUX/Next/Add",
-  "zip": "tdcut-app-2.68.0.zip",
-  "sha256": "98af3b957fc1ac35fd070c91fa1536fc527d6b43348201a6e0a354bf59dd05e6",
-  "sig": "O5bxdJH2uJn7U34xmeh3N8p37f344CM1Ri/5d459xy4Mp8/ZUvsIQkES0qQf5M6oRPPpE33sWLqE/EdxrikLAg==",
+  "version": "2.69.0",
+  "notes": "ปักตะกร้า: เลือกปุ่มวงกลม TUX ในตารางสินค้าให้ติด (นับเฉพาะ input แบบ TD FRAM VIP)",
+  "zip": "tdcut-app-2.69.0.zip",
+  "sha256": "880abbf109bb993912317316115b78baeb8defa1a5397dc76fe509250033df28",
+  "sig": "mAv+9o9MVyT2WMRmieJB68mGwBf3wgy3Il30FQPc4YCYP4BATwDXBrc8qvMAofjyqeV8dSYQh/e1z/NJQyJsAQ==",
   "date": "2026-11-29",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
