@@ -1,10 +1,10 @@
 {
-  "version": "2.60.1",
-  "notes": "อัปเดตผ่าน GitHub ได้แล้ว · แก้ TikTok Studio ขึ้น Something went wrong (เปิด Chrome แบบ TD FRAM VIP)",
-  "zip": "tdcut-app-2.60.1.zip",
-  "sha256": "cedaf4e76d26505e7b3b2549e716804f4c345113438e42b449fd7d61301ad8ee",
-  "sig": "6cmKlmIWzr7Leqm930Y33awn2loeCPZuSFe5aNG9i7MPosrGgnvEyFD6Qf11ayZT/usVapmU6nzkJmnj6hLxAQ==",
+  "version": "2.61.0",
+  "notes": "ตั้งเวลาโพสต์ TikTok (ตั้งใน TikTok / รอโพสต์ในโปรแกรม) · โหมดตัดจากคนพูดเรนเดอร์พร้อมกันได้หลายคลิป",
+  "zip": "tdcut-app-2.61.0.zip",
+  "sha256": "87a24ffd98ab15684e54ba0b2399010bbdfdd93902f0168e45c496a1a2cea9d6",
+  "sig": "VugMHVFUokhAaYXpINTHPszlPj5e4U+TpTRqVDh3LArvPD15nWZIb+OJk84ZW2K+fQgoBGkR7CMQt0XYIChZDQ==",
   "date": "2026-11-29",
-  "minShell": "2.60.0",
+  "minShell": "2.61.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
 }
