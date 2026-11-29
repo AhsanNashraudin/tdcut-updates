@@ -1,9 +1,9 @@
 {
-  "version": "2.67.0",
-  "notes": "ปักตะกร้า: ใส่ชื่อบนตะกร้า ≤30 ตัวอักษร (แบบ TD FRAM VIP) · เลือกตะกร้ารายคลิปในคลังคลิป",
-  "zip": "tdcut-app-2.67.0.zip",
-  "sha256": "34ff326f59c1ee31a04f8e385052a8734f683c6d28bf2c554e976cec68aead65",
-  "sig": "QKVDNVekOfUXpZG68wYEeui68lLoO0+1O9/G5ToWih0voXcYsvW8NGTSVbUJ8ZD2+fpSr/20bPwVgQpsuWPIBA==",
+  "version": "2.68.0",
+  "notes": "ปักตะกร้าแบบ TD FRAM VIP: แก้หาหน้าต่างสินค้าผิด (จับ footer) · ตัวเต็ม 2.68 คลิกเมาส์จริงที่ปุ่ม TUX/Next/Add",
+  "zip": "tdcut-app-2.68.0.zip",
+  "sha256": "98af3b957fc1ac35fd070c91fa1536fc527d6b43348201a6e0a354bf59dd05e6",
+  "sig": "O5bxdJH2uJn7U34xmeh3N8p37f344CM1Ri/5d459xy4Mp8/ZUvsIQkES0qQf5M6oRPPpE33sWLqE/EdxrikLAg==",
   "date": "2026-11-29",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
