@@ -1,9 +1,9 @@
 {
-  "version": "2.69.0",
-  "notes": "ปักตะกร้า: เลือกปุ่มวงกลม TUX ในตารางสินค้าให้ติด (นับเฉพาะ input แบบ TD FRAM VIP)",
-  "zip": "tdcut-app-2.69.0.zip",
-  "sha256": "880abbf109bb993912317316115b78baeb8defa1a5397dc76fe509250033df28",
-  "sig": "mAv+9o9MVyT2WMRmieJB68mGwBf3wgy3Il30FQPc4YCYP4BATwDXBrc8qvMAofjyqeV8dSYQh/e1z/NJQyJsAQ==",
+  "version": "2.70.0",
+  "notes": "ตั้งเวลาโพสต์ TikTok: รองรับฟอร์มใหม่ (ช่องวันที่/เวลา/เขตเวลา + ปฏิทิน + ตัวเลือกเวลา 12/24 ชม.) แบบ TD FRAM VIP",
+  "zip": "tdcut-app-2.70.0.zip",
+  "sha256": "b4b2145ec2b56cf751967e3c8a441ad8a73e083664bb45d4cc1eab57acc7dd8c",
+  "sig": "nbP5n1gNEuUmwXVtP+O7d9W+/HN3TDRdWIR/chWCqnk12DeufqVmjL72bwYqkytyI+50M0rRV0xemoYII8c6Cw==",
   "date": "2026-11-29",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
