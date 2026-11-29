@@ -1,9 +1,9 @@
 {
-  "version": "2.72.0",
-  "notes": "ตั้งเวลา: กดวันที่/เวลาในปฏิทินแบบ TD FRAM VIP (คลิกจำลองก่อน ไม่ได้ผลค่อยคลิกจริง) + บอกสาเหตุเมื่อเลือกไม่ได้",
-  "zip": "tdcut-app-2.72.0.zip",
-  "sha256": "577eaf8fc73aa60869c29161f044dee8b1d668c899439eec684014f3dc2db463",
-  "sig": "g7CNlYVadYo7+5ZFDvmmp0vp8U2xLbSZxNIHo6fMUO3Kie0kvonXmxpVEP1VsjlmQ+chkl0g7ixsLB3On9p9Dg==",
+  "version": "2.73.0",
+  "notes": "ตั้งเวลา TikTok: อ่านค่าวันที่/เวลาได้ทุกชั้น + เก็บข้อมูลหน้าตั้งเวลาให้อัตโนมัติเมื่อไม่สำเร็จ",
+  "zip": "tdcut-app-2.73.0.zip",
+  "sha256": "f04f939f16f5b147f6a7a076e21dafd60f5ce395c6aa0ff35ed2adbeb1398935",
+  "sig": "mxe/YDoRr3LLzYUFcab9mw+Xlt/JQqaTyTqOqBcz9wQNHzsEc8Vnbsaxk3JXm+1ywTZFHfUAtrwhf+TDSEHsAw==",
   "date": "2026-11-29",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
