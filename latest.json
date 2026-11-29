@@ -1,10 +1,10 @@
 {
-  "version": "2.61.0",
-  "notes": "ตั้งเวลาโพสต์ TikTok (ตั้งใน TikTok / รอโพสต์ในโปรแกรม) · โหมดตัดจากคนพูดเรนเดอร์พร้อมกันได้หลายคลิป",
-  "zip": "tdcut-app-2.61.0.zip",
-  "sha256": "87a24ffd98ab15684e54ba0b2399010bbdfdd93902f0168e45c496a1a2cea9d6",
-  "sig": "VugMHVFUokhAaYXpINTHPszlPj5e4U+TpTRqVDh3LArvPD15nWZIb+OJk84ZW2K+fQgoBGkR7CMQt0XYIChZDQ==",
+  "version": "2.62.0",
+  "notes": "แก้ TikTok Studio ขึ้น Something went wrong: แปลงคลิปเป็น MP4 มาตรฐาน (H.264 + AAC) ด้วย ffmpeg ก่อนส่ง แบบ TD FRAM VIP",
+  "zip": "tdcut-app-2.62.0.zip",
+  "sha256": "00a6496123fa06fc6674034f1feca486da7ce73dd67bd29e0b6b45a360fca3cf",
+  "sig": "eTfw1HUBsyszvKkOiGu48GbXeDCc+WOhGxclfSjDvbVZ0COZ+HGe2xxtt9+4phyNHIHYyu3Y1kXMQv9641xPCg==",
   "date": "2026-11-29",
-  "minShell": "2.61.0",
+  "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
 }
