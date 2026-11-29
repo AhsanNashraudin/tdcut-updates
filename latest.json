@@ -1,9 +1,9 @@
 {
-  "version": "2.63.0",
-  "notes": "แก้ปักตะกร้าไม่เลือกสินค้าในหน้าต่าง Add product links",
-  "zip": "tdcut-app-2.63.0.zip",
-  "sha256": "af6702d0d0c725f501a8fd6b354cea2663796a498e86f7a4ca45c2bf933ab258",
-  "sig": "O7T/lS/esSkhXTTrkgCGu+K8bNGR+7ujsCibjAyiSb+LPimoXEHh12/abvk37O+vr2vN4b/4bIq3CJd6xn0TCg==",
+  "version": "2.64.0",
+  "notes": "ปุ่ม 🔄 อัปเดตที่ส่วนหัว · ปักตะกร้า: รอปุ่มเพิ่มลิงก์ + เลือกสินค้าในตารางให้ติด",
+  "zip": "tdcut-app-2.64.0.zip",
+  "sha256": "e48383ea986fa76d92460e808bc20d236ee0bc30a8f5a2e7fb31c9805ccb1eb9",
+  "sig": "v8dNv0QUjDl/N/8egni5PC6KlfvdoredlsD+ntnZqPZLI5AkWwD6xD/xzW+dSBg2BmHXnGrVMDOsuKUrKE8tAQ==",
   "date": "2026-11-29",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
