@@ -1,9 +1,9 @@
 {
-  "version": "2.64.0",
-  "notes": "ปุ่ม 🔄 อัปเดตที่ส่วนหัว · ปักตะกร้า: รอปุ่มเพิ่มลิงก์ + เลือกสินค้าในตารางให้ติด",
-  "zip": "tdcut-app-2.64.0.zip",
-  "sha256": "e48383ea986fa76d92460e808bc20d236ee0bc30a8f5a2e7fb31c9805ccb1eb9",
-  "sig": "v8dNv0QUjDl/N/8egni5PC6KlfvdoredlsD+ntnZqPZLI5AkWwD6xD/xzW+dSBg2BmHXnGrVMDOsuKUrKE8tAQ==",
+  "version": "2.65.0",
+  "notes": "แก้หน้า TikTok พัง (Something went wrong) ตอนใส่แคปชั่นหลายบรรทัด · ตัวเต็ม 2.65 พิมพ์แคปชั่นด้วยคีย์บอร์ดจริงแบบ TD FRAM VIP",
+  "zip": "tdcut-app-2.65.0.zip",
+  "sha256": "aab6d298446ca9f34ce6cfb8b4af2ee4ac7a5304f986c17c37c4693e60a5c6a6",
+  "sig": "0bO1v0Pp8+6d2eZQQoe6CMgakr1c8lxRSpJovek+wRFn91FkXiB65KPfdsi8HYtwbuAxyOsqXupymkniPm7zDQ==",
   "date": "2026-11-29",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
