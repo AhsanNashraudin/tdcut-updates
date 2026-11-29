@@ -1,9 +1,9 @@
 {
-  "version": "2.73.0",
-  "notes": "ตั้งเวลา TikTok: อ่านค่าวันที่/เวลาได้ทุกชั้น + เก็บข้อมูลหน้าตั้งเวลาให้อัตโนมัติเมื่อไม่สำเร็จ",
-  "zip": "tdcut-app-2.73.0.zip",
-  "sha256": "f04f939f16f5b147f6a7a076e21dafd60f5ce395c6aa0ff35ed2adbeb1398935",
-  "sig": "mxe/YDoRr3LLzYUFcab9mw+Xlt/JQqaTyTqOqBcz9wQNHzsEc8Vnbsaxk3JXm+1ywTZFHfUAtrwhf+TDSEHsAw==",
+  "version": "2.74.0",
+  "notes": "ตั้งเวลาโพสต์ TikTok ใช้ระบบเดียวกับ TD FRAM VIP (มีวิธีสำรองอัตโนมัติ)",
+  "zip": "tdcut-app-2.74.0.zip",
+  "sha256": "db9b5e1b0415a520ac7cd5c15930be258143819a9925acc820f2d989829ae4b4",
+  "sig": "/Hox4YF5ZJxENHtbu9okHaInxcnISLxuI59cSvkcJ74WkmiXPTikIqrp+WB7c3UU5Tg9otMqDvY8IHgz3HUzDQ==",
   "date": "2026-11-29",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
