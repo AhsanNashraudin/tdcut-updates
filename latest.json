@@ -1,9 +1,9 @@
 {
-  "version": "2.71.0",
-  "notes": "ตั้งเวลาโพสต์: หาปฏิทิน/ตัวเลือกเวลาจากสิ่งที่เห็นบนจอ (TikTok เปลี่ยนชื่อคลาส) · รองรับวันที่แบบ Nov 29, 2026",
-  "zip": "tdcut-app-2.71.0.zip",
-  "sha256": "9694672407aec41aa29afc5a194abca77e0b4a23a70ad655bc4c9b1388317c12",
-  "sig": "AWyGH4us2koaTFTSSRysD7HbHSpA6lErnkRWOdfoRq4pT0X89wCa+5AERKCw+X7Q3TBXrh3+vb3WNVo/i/QBDA==",
+  "version": "2.72.0",
+  "notes": "ตั้งเวลา: กดวันที่/เวลาในปฏิทินแบบ TD FRAM VIP (คลิกจำลองก่อน ไม่ได้ผลค่อยคลิกจริง) + บอกสาเหตุเมื่อเลือกไม่ได้",
+  "zip": "tdcut-app-2.72.0.zip",
+  "sha256": "577eaf8fc73aa60869c29161f044dee8b1d668c899439eec684014f3dc2db463",
+  "sig": "g7CNlYVadYo7+5ZFDvmmp0vp8U2xLbSZxNIHo6fMUO3Kie0kvonXmxpVEP1VsjlmQ+chkl0g7ixsLB3On9p9Dg==",
   "date": "2026-11-29",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
