@@ -1,9 +1,9 @@
 {
-  "version": "2.62.0",
-  "notes": "แก้ TikTok Studio ขึ้น Something went wrong: แปลงคลิปเป็น MP4 มาตรฐาน (H.264 + AAC) ด้วย ffmpeg ก่อนส่ง แบบ TD FRAM VIP",
-  "zip": "tdcut-app-2.62.0.zip",
-  "sha256": "00a6496123fa06fc6674034f1feca486da7ce73dd67bd29e0b6b45a360fca3cf",
-  "sig": "eTfw1HUBsyszvKkOiGu48GbXeDCc+WOhGxclfSjDvbVZ0COZ+HGe2xxtt9+4phyNHIHYyu3Y1kXMQv9641xPCg==",
+  "version": "2.63.0",
+  "notes": "แก้ปักตะกร้าไม่เลือกสินค้าในหน้าต่าง Add product links",
+  "zip": "tdcut-app-2.63.0.zip",
+  "sha256": "af6702d0d0c725f501a8fd6b354cea2663796a498e86f7a4ca45c2bf933ab258",
+  "sig": "O7T/lS/esSkhXTTrkgCGu+K8bNGR+7ujsCibjAyiSb+LPimoXEHh12/abvk37O+vr2vN4b/4bIq3CJd6xn0TCg==",
   "date": "2026-11-29",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
