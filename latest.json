@@ -1,9 +1,9 @@
 {
-  "version": "2.77.0",
-  "notes": "👥 แบ่งคลิปให้แต่ละบัญชี TikTok แล้วโพสต์ทุกบัญชีในคำสั่งเดียว · ปกคลิปมีพาดหัว · คลังกดหยุดได้",
-  "zip": "tdcut-app-2.77.0.zip",
-  "sha256": "bcaac755fdf071e4b252a94c366f23922b18a6f9a4c54a94ddfad70a1ee02037",
-  "sig": "BY9j2CMyt9UpPkiWP7gcJHj+hkxyoZRuTBUnKG/P9HSMAytIqtBvxBqECpUici+79UcqEOTxmlw7D/ykL4DTCQ==",
+  "version": "2.78.0",
+  "notes": "สลับสินค้าเวลาโพสต์ · เหลื่อมเวลาตั้งโพสต์แต่ละบัญชี ไม่โพสต์พร้อมกัน",
+  "zip": "tdcut-app-2.78.0.zip",
+  "sha256": "88f9238cc885df5f48b5525ab3c0bece23fc41656a7eb1a16e3f3d8fd7592dc4",
+  "sig": "m/VxILtIATAXSiugT9Lsmtt3HtL/aVtIeWxbxN7918uW1Tx36sx+sRC82m9DEP/twLMgoW/RLJluA5B3DVy0Ag==",
   "date": "2026-12-02",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
