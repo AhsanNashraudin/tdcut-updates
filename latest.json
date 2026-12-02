@@ -1,10 +1,10 @@
 {
-  "version": "2.75.0",
-  "notes": "กดปุ่มตั้งเวลา/ยืนยันโพสต์ด้วยขั้นตอนเดียวกับ TD FRAM VIP",
-  "zip": "tdcut-app-2.75.0.zip",
-  "sha256": "1ff40bfb1945f61285ddc4985bd1c7d8bb06dec1d6d95b71595e11bbb40fe709",
-  "sig": "8MIqoaNJ03RJOPbtn1rCgP+IArNhC3bP86R6w1wAlOBqfM9o6HyEYO4iEQYF7mSQP5ab/Y18Da5Mjo4pUt57BA==",
-  "date": "2026-11-29",
+  "version": "2.76.0",
+  "notes": "พาดหัวขึ้นตั้งแต่เฟรมแรก (ใช้เป็นปกคลิป) · คลังคลิปกดหยุด/เล่นได้",
+  "zip": "tdcut-app-2.76.0.zip",
+  "sha256": "0e720f6ce55f9352683b32baebd3c598b35472e0348afa20480969b4e81f6b47",
+  "sig": "zTmEs5ShxFR7LpfEnv2SGsgpZll7xOElEKn6MuC0mNtvf4qFyfCfkX87L0QyjivGUZhNSLoQfEs2mVohbiBSBg==",
+  "date": "2026-12-02",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
 }
