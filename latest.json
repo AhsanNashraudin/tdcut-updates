@@ -1,9 +1,9 @@
 {
-  "version": "2.76.0",
-  "notes": "พาดหัวขึ้นตั้งแต่เฟรมแรก (ใช้เป็นปกคลิป) · คลังคลิปกดหยุด/เล่นได้",
-  "zip": "tdcut-app-2.76.0.zip",
-  "sha256": "0e720f6ce55f9352683b32baebd3c598b35472e0348afa20480969b4e81f6b47",
-  "sig": "zTmEs5ShxFR7LpfEnv2SGsgpZll7xOElEKn6MuC0mNtvf4qFyfCfkX87L0QyjivGUZhNSLoQfEs2mVohbiBSBg==",
+  "version": "2.77.0",
+  "notes": "👥 แบ่งคลิปให้แต่ละบัญชี TikTok แล้วโพสต์ทุกบัญชีในคำสั่งเดียว · ปกคลิปมีพาดหัว · คลังกดหยุดได้",
+  "zip": "tdcut-app-2.77.0.zip",
+  "sha256": "bcaac755fdf071e4b252a94c366f23922b18a6f9a4c54a94ddfad70a1ee02037",
+  "sig": "BY9j2CMyt9UpPkiWP7gcJHj+hkxyoZRuTBUnKG/P9HSMAytIqtBvxBqECpUici+79UcqEOTxmlw7D/ykL4DTCQ==",
   "date": "2026-12-02",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
