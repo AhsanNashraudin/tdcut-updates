@@ -1,9 +1,9 @@
 {
-  "version": "2.79.0",
-  "notes": "ปกคลิป: ย้ายพาดหัวลงมาอยู่ในกรอบที่ TikTok โชว์ในหน้าโปรไฟล์ ตัวใหญ่ขึ้น ขึ้น 2 บรรทัดได้",
-  "zip": "tdcut-app-2.79.0.zip",
-  "sha256": "22e84324bca608c438ceb8848decb3571c675c1b200f764c9ddf9c0849c8b2ce",
-  "sig": "21KVYmvhsemJ6yvgMLrWeep7O4OsfBwJjy0BVZG5xlsIzSHMhi3GDnaauu02/qMmtZya4IoDunpMmBYoUiK+AA==",
+  "version": "2.80.0",
+  "notes": "🎧 AI ฟังตรวจเสียงพากย์ทุกประโยค เจอภาษาอังกฤษ/เสียงนอกบทจะสร้างใหม่ให้เอง",
+  "zip": "tdcut-app-2.80.0.zip",
+  "sha256": "5282788de3aa30af1ddddf6e9142700652c8df03de4a2434cdab0fb9bea25ed0",
+  "sig": "npNgSrQ8HNN0xUtO9PzPO1ddf3SxWd4KOQJMsrgcLkkFx4qKr3nSKlt0MD/pkMKyGaUPw3LWlAKQ/syiS8HsAg==",
   "date": "2026-12-05",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
