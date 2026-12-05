@@ -1,10 +1,10 @@
 {
-  "version": "2.78.0",
-  "notes": "สลับสินค้าเวลาโพสต์ · เหลื่อมเวลาตั้งโพสต์แต่ละบัญชี ไม่โพสต์พร้อมกัน",
-  "zip": "tdcut-app-2.78.0.zip",
-  "sha256": "88f9238cc885df5f48b5525ab3c0bece23fc41656a7eb1a16e3f3d8fd7592dc4",
-  "sig": "m/VxILtIATAXSiugT9Lsmtt3HtL/aVtIeWxbxN7918uW1Tx36sx+sRC82m9DEP/twLMgoW/RLJluA5B3DVy0Ag==",
-  "date": "2026-12-02",
+  "version": "2.79.0",
+  "notes": "ปกคลิป: ย้ายพาดหัวลงมาอยู่ในกรอบที่ TikTok โชว์ในหน้าโปรไฟล์ ตัวใหญ่ขึ้น ขึ้น 2 บรรทัดได้",
+  "zip": "tdcut-app-2.79.0.zip",
+  "sha256": "22e84324bca608c438ceb8848decb3571c675c1b200f764c9ddf9c0849c8b2ce",
+  "sig": "21KVYmvhsemJ6yvgMLrWeep7O4OsfBwJjy0BVZG5xlsIzSHMhi3GDnaauu02/qMmtZya4IoDunpMmBYoUiK+AA==",
+  "date": "2026-12-05",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
 }
