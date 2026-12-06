@@ -1,10 +1,10 @@
 {
-  "version": "2.80.0",
-  "notes": "🎧 AI ฟังตรวจเสียงพากย์ทุกประโยค เจอภาษาอังกฤษ/เสียงนอกบทจะสร้างใหม่ให้เอง",
-  "zip": "tdcut-app-2.80.0.zip",
-  "sha256": "5282788de3aa30af1ddddf6e9142700652c8df03de4a2434cdab0fb9bea25ed0",
-  "sig": "npNgSrQ8HNN0xUtO9PzPO1ddf3SxWd4KOQJMsrgcLkkFx4qKr3nSKlt0MD/pkMKyGaUPw3LWlAKQ/syiS8HsAg==",
-  "date": "2026-12-05",
+  "version": "2.81.0",
+  "notes": "ชื่อไฟล์คลิป = ชื่อโฟลเดอร์สินค้า + เลขรันต่อเนื่อง ไม่ซ้ำข้ามรอบ",
+  "zip": "tdcut-app-2.81.0.zip",
+  "sha256": "d72595b5f1cf719740442ebe20b646e687b08fd3ba3b41ed64b00369ae22b2be",
+  "sig": "ueRO/lVKT5b49ndgGUg5egKE37SvYG0XGwmprdYsJkSlWgv8YpgYeKWhPNXq8G7rcQtZEHxpvPfXPqNRf7MWCw==",
+  "date": "2026-12-06",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
 }
