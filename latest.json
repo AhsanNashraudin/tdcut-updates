@@ -1,9 +1,9 @@
 {
-  "version": "2.82.0",
-  "notes": "📱 ส่งคลิปจากมือถือเข้าโปรแกรม (สแกน QR · ไฟล์ต้นฉบับ) — ต้องลงตัวโปรแกรม 2.82 ขึ้นไป",
-  "zip": "tdcut-app-2.82.0.zip",
-  "sha256": "a5caf3d95a6bc1232edcdc86f21f994cc5de3c4541368582e2c01b134a869fe3",
-  "sig": "GEi1TZ/nUKGZ5Ycry0JsToh1T7G8FL/jGhveEtn9145uJDJe+MI0Dtf/R3GSiimAiXo4PYggR7RVv7FI+kQ7Dg==",
+  "version": "2.83.0",
+  "notes": "แก้แฮชแท็กภาษาไทยตกหล่นตอนโพสต์ TikTok (ใส่ทั้งคำแบบ TD FRAM VIP)",
+  "zip": "tdcut-app-2.83.0.zip",
+  "sha256": "418393677f141769d97e91c8d3770aece6f8ee35413a31ade65a8bd131a1453a",
+  "sig": "+qqW92eSeW5bPDf5qn/VYojvjDWqjUhsgFW/SYn2R8/53d/iJZTi+9NHVw0eDDpedAQvORnIhLtPXOTbk10FDA==",
   "date": "2026-12-07",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
