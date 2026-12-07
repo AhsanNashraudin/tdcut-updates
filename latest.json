@@ -1,9 +1,9 @@
 {
-  "version": "2.83.0",
-  "notes": "แก้แฮชแท็กภาษาไทยตกหล่นตอนโพสต์ TikTok (ใส่ทั้งคำแบบ TD FRAM VIP)",
-  "zip": "tdcut-app-2.83.0.zip",
-  "sha256": "418393677f141769d97e91c8d3770aece6f8ee35413a31ade65a8bd131a1453a",
-  "sig": "+qqW92eSeW5bPDf5qn/VYojvjDWqjUhsgFW/SYn2R8/53d/iJZTi+9NHVw0eDDpedAQvORnIhLtPXOTbk10FDA==",
+  "version": "2.84.0",
+  "notes": "แคปชั่น TikTok ใส่ทีละคำทั้งคำ — สระ/วรรณยุกต์ไทยไม่หลุด ไม่มีคำแปลกแทรก + ตรวจซ้ำก่อนโพสต์",
+  "zip": "tdcut-app-2.84.0.zip",
+  "sha256": "520bfbe4eb9c4bc3e0b55cff93e03470d8142c9046f2cf64816312a64b52f463",
+  "sig": "1OpM7g5IldvvW2EN2gi+f2ykShxaeNKZnGSI8iaKb44Lm75wx11Iig/7PxpdmAULBiUnYCkhYBPkRuMQzLsVBw==",
   "date": "2026-12-07",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
