@@ -1,10 +1,10 @@
 {
-  "version": "2.81.0",
-  "notes": "ชื่อไฟล์คลิป = ชื่อโฟลเดอร์สินค้า + เลขรันต่อเนื่อง ไม่ซ้ำข้ามรอบ",
-  "zip": "tdcut-app-2.81.0.zip",
-  "sha256": "d72595b5f1cf719740442ebe20b646e687b08fd3ba3b41ed64b00369ae22b2be",
-  "sig": "ueRO/lVKT5b49ndgGUg5egKE37SvYG0XGwmprdYsJkSlWgv8YpgYeKWhPNXq8G7rcQtZEHxpvPfXPqNRf7MWCw==",
-  "date": "2026-12-06",
+  "version": "2.82.0",
+  "notes": "📱 ส่งคลิปจากมือถือเข้าโปรแกรม (สแกน QR · ไฟล์ต้นฉบับ) — ต้องลงตัวโปรแกรม 2.82 ขึ้นไป",
+  "zip": "tdcut-app-2.82.0.zip",
+  "sha256": "a5caf3d95a6bc1232edcdc86f21f994cc5de3c4541368582e2c01b134a869fe3",
+  "sig": "GEi1TZ/nUKGZ5Ycry0JsToh1T7G8FL/jGhveEtn9145uJDJe+MI0Dtf/R3GSiimAiXo4PYggR7RVv7FI+kQ7Dg==",
+  "date": "2026-12-07",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
 }
