@@ -1,10 +1,10 @@
 {
-  "version": "2.84.0",
-  "notes": "แคปชั่น TikTok ใส่ทีละคำทั้งคำ — สระ/วรรณยุกต์ไทยไม่หลุด ไม่มีคำแปลกแทรก + ตรวจซ้ำก่อนโพสต์",
-  "zip": "tdcut-app-2.84.0.zip",
-  "sha256": "520bfbe4eb9c4bc3e0b55cff93e03470d8142c9046f2cf64816312a64b52f463",
-  "sig": "1OpM7g5IldvvW2EN2gi+f2ykShxaeNKZnGSI8iaKb44Lm75wx11Iig/7PxpdmAULBiUnYCkhYBPkRuMQzLsVBw==",
-  "date": "2026-12-07",
+  "version": "2.85.0",
+  "notes": "เพิ่มภาษาพากย์ 14 ภาษา รวมภาษาลาว (บท ซับ แคปชั่น เสียง) พร้อมฟอนต์ลาว",
+  "zip": "tdcut-app-2.85.0.zip",
+  "sha256": "b397611393d8f743bfa71e5dfab847c3ec405b5f9e0333242bba17ecf1b28863",
+  "sig": "aBNLMvO2F0wWKs5MBgA4RNssGI0Gzt9/el+RnNcj9PzhRc/IOBYNtYd0yI0sP/joUWqxbln/QT7Z1Cm8cYUUDQ==",
+  "date": "2026-12-08",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
 }
