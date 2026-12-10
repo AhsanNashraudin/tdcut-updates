@@ -1,9 +1,9 @@
 {
-  "version": "2.85.1",
-  "notes": "เพิ่มปุ่ม 📋 วาง ข้างช่อง API key และคีย์ลิขสิทธิ์ (แก้ปัญหาวางคีย์ไม่ได้)",
-  "zip": "tdcut-app-2.85.1.zip",
-  "sha256": "5868e7c828642377d86edb3c816a9f3d437c9519168b9713788ad7bcfe2af8c3",
-  "sig": "pOdPlMRO8GaBA3ZM8hxIJeIxJwNpgwaRITy+OeBpj5L2/ptdV8cKBY+vI4f7gk6cBM+37Xw9RxSZgD38nXpsAw==",
+  "version": "2.85.2",
+  "notes": "ปุ่ม 📋 วางคีย์: วางลงรายการคีย์ได้ทันที (แก้ Mac วางคีย์ไม่ได้)",
+  "zip": "tdcut-app-2.85.2.zip",
+  "sha256": "e17cd9146866740022f8a15e055378ffa91429fc268088d3c81ea0ee6f57a3aa",
+  "sig": "Fd8NeI0vtzIY/PtrwR6w4qErjoCTPe6smqmw/pm6YZIhKEphYvNYWjws37GkmIybH1Cpian5+WmStCzTNrncDA==",
   "date": "2026-12-10",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
