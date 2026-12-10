@@ -1,10 +1,10 @@
 {
-  "version": "2.85.0",
-  "notes": "เพิ่มภาษาพากย์ 14 ภาษา รวมภาษาลาว (บท ซับ แคปชั่น เสียง) พร้อมฟอนต์ลาว",
-  "zip": "tdcut-app-2.85.0.zip",
-  "sha256": "b397611393d8f743bfa71e5dfab847c3ec405b5f9e0333242bba17ecf1b28863",
-  "sig": "aBNLMvO2F0wWKs5MBgA4RNssGI0Gzt9/el+RnNcj9PzhRc/IOBYNtYd0yI0sP/joUWqxbln/QT7Z1Cm8cYUUDQ==",
-  "date": "2026-12-08",
+  "version": "2.85.1",
+  "notes": "เพิ่มปุ่ม 📋 วาง ข้างช่อง API key และคีย์ลิขสิทธิ์ (แก้ปัญหาวางคีย์ไม่ได้)",
+  "zip": "tdcut-app-2.85.1.zip",
+  "sha256": "5868e7c828642377d86edb3c816a9f3d437c9519168b9713788ad7bcfe2af8c3",
+  "sig": "pOdPlMRO8GaBA3ZM8hxIJeIxJwNpgwaRITy+OeBpj5L2/ptdV8cKBY+vI4f7gk6cBM+37Xw9RxSZgD38nXpsAw==",
+  "date": "2026-12-10",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
 }
