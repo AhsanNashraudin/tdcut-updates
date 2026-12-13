@@ -1,10 +1,10 @@
 {
-  "version": "2.85.2",
-  "notes": "ปุ่ม 📋 วางคีย์: วางลงรายการคีย์ได้ทันที (แก้ Mac วางคีย์ไม่ได้)",
-  "zip": "tdcut-app-2.85.2.zip",
-  "sha256": "e17cd9146866740022f8a15e055378ffa91429fc268088d3c81ea0ee6f57a3aa",
-  "sig": "Fd8NeI0vtzIY/PtrwR6w4qErjoCTPe6smqmw/pm6YZIhKEphYvNYWjws37GkmIybH1Cpian5+WmStCzTNrncDA==",
-  "date": "2026-12-10",
+  "version": "2.85.3",
+  "notes": "แก้ปักตะกร้า TikTok: หน้า Add link เลือก Products ไว้แล้วให้กด Next เลย (ไม่คลิกซ้ำจนเมนูค้าง)",
+  "zip": "tdcut-app-2.85.3.zip",
+  "sha256": "cb3bea5240365ccd3c24d549c762a3876e65760aee7f1d6d4195960fb581e5f2",
+  "sig": "8jegDQQFTo1lrYwT8gKmP5BhFuLmYgODYz9g6Jxy8YYwl58cpQDvssjLHU25vwoJLtSGCNAS7roMbAPP5ux1Dg==",
+  "date": "2026-12-13",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
 }
