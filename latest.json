@@ -1,10 +1,10 @@
 {
-  "version": "2.85.3",
-  "notes": "แก้ปักตะกร้า TikTok: หน้า Add link เลือก Products ไว้แล้วให้กด Next เลย (ไม่คลิกซ้ำจนเมนูค้าง)",
-  "zip": "tdcut-app-2.85.3.zip",
-  "sha256": "cb3bea5240365ccd3c24d549c762a3876e65760aee7f1d6d4195960fb581e5f2",
-  "sig": "8jegDQQFTo1lrYwT8gKmP5BhFuLmYgODYz9g6Jxy8YYwl58cpQDvssjLHU25vwoJLtSGCNAS7roMbAPP5ux1Dg==",
-  "date": "2026-12-13",
+  "version": "2.85.4",
+  "notes": "ย่อให้กระชับ/ทุกโหมดตัดจากเสียงพูด: เพิ่มช่องติ๊ก ใส่ซับ และ ใส่พาดหัว (ปิดพาดหัวได้)",
+  "zip": "tdcut-app-2.85.4.zip",
+  "sha256": "79e074cd5cad89004042f37a066660b44ff50b99432d8931c7aefe9be04621de",
+  "sig": "HkIG8+Y8SHzMSlullqqwyhH8NDbb1iNOMO9o4NIjcezxBo+atyTDi5HO3M4uMeiVuOqXt/IL/MA2gu9G9KgzAg==",
+  "date": "2026-12-17",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
 }
