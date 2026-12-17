@@ -1,9 +1,9 @@
 {
-  "version": "2.85.4",
-  "notes": "ย่อให้กระชับ/ทุกโหมดตัดจากเสียงพูด: เพิ่มช่องติ๊ก ใส่ซับ และ ใส่พาดหัว (ปิดพาดหัวได้)",
-  "zip": "tdcut-app-2.85.4.zip",
-  "sha256": "79e074cd5cad89004042f37a066660b44ff50b99432d8931c7aefe9be04621de",
-  "sig": "HkIG8+Y8SHzMSlullqqwyhH8NDbb1iNOMO9o4NIjcezxBo+atyTDi5HO3M4uMeiVuOqXt/IL/MA2gu9G9KgzAg==",
+  "version": "2.85.5",
+  "notes": "B-roll: กำหนดช่วงวินาทีที่ใส่เองได้ หรือให้ AI หาจังหวะอัตโนมัติ + ปรับความยาวต่อครั้ง (ใช้ได้ทุกโหมดตัดจากเสียงพูด รวมย่อให้กระชับ)",
+  "zip": "tdcut-app-2.85.5.zip",
+  "sha256": "2a79cb182852b0b209bbdc101162d7e3c635763d94fc5d380ebd404dde2b6657",
+  "sig": "Kfv5oxjfe8JbSbJLr6c+KFZ1FHEHpDGnoQ6F88vpBdEBZsY+TBgcs6JXC6fw5TwduU3vfo0v0OuuckQsCWQ0BQ==",
   "date": "2026-12-17",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
