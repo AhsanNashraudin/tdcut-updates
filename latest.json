@@ -1,10 +1,10 @@
 {
-  "version": "2.85.5",
-  "notes": "B-roll: กำหนดช่วงวินาทีที่ใส่เองได้ หรือให้ AI หาจังหวะอัตโนมัติ + ปรับความยาวต่อครั้ง (ใช้ได้ทุกโหมดตัดจากเสียงพูด รวมย่อให้กระชับ)",
-  "zip": "tdcut-app-2.85.5.zip",
-  "sha256": "2a79cb182852b0b209bbdc101162d7e3c635763d94fc5d380ebd404dde2b6657",
-  "sig": "Kfv5oxjfe8JbSbJLr6c+KFZ1FHEHpDGnoQ6F88vpBdEBZsY+TBgcs6JXC6fw5TwduU3vfo0v0OuuckQsCWQ0BQ==",
-  "date": "2026-12-17",
+  "version": "2.85.6",
+  "notes": "เลือกตำแหน่งซับได้ (บนสุด–ล่างสุด หรือลากบนจอตัวอย่างเอง) ใช้กับทุกโหมด",
+  "zip": "tdcut-app-2.85.6.zip",
+  "sha256": "b816db3e53bae3fa41fa2a7bed247931de2acbd59ad286c0cebd7f03da5394fb",
+  "sig": "NO4Cp2+e2iX6HmVXzD2Fpw+OwXIW6Uo0y5v/7uT4+KpyugO7VoAbYQKNo+JMwBGYTaFOWyh1XNjKihFby0RwDA==",
+  "date": "2026-12-18",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
 }
