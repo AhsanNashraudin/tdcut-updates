@@ -1,10 +1,10 @@
 {
-  "version": "2.85.7",
-  "notes": "ย่อให้กระชับ: ทำทุกคลิปในรายการต่อเนื่อง, ระดับฮุกพาดหัว, พาดหัวไม่มีพื้นหลัง (ขอบขาว/ดำ)",
-  "zip": "tdcut-app-2.85.7.zip",
-  "sha256": "2bc340bc2f0a71d783ae74affc629cdda79d4122b8223a05429ecfb6f0bf32ab",
-  "sig": "ZftflaUeAOCm4tV7dPj0GLJx0vhEQveXlsFeASvedgupevnm4J00K7xebku04tvXv+A4Zqmuxfy0qq/e5ieFDA==",
-  "date": "2026-12-19",
+  "version": "2.85.8",
+  "notes": "แจ้งสถานะคีย์ชัดเจน (ฟรี/เสียเงิน) เมื่อติดโควต้า และแก้ข้อความไม่ให้เขียนว่าโควต้าฟรีเสมอ",
+  "zip": "tdcut-app-2.85.8.zip",
+  "sha256": "b96cec1b55571ac16fa858ad4045b706957d15e457465645b2dc3ae8f75c0834",
+  "sig": "FrJLmLcIdARBFeSAzt1ALqJPUdwUj9DcyP9njM/7CLTDhLrVyJhiLEcMSnjGazWe5XqOmJtQy8A2ckvgCdnvCQ==",
+  "date": "2026-12-21",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
 }
