@@ -1,10 +1,10 @@
 {
-  "version": "2.85.6",
-  "notes": "เลือกตำแหน่งซับได้ (บนสุด–ล่างสุด หรือลากบนจอตัวอย่างเอง) ใช้กับทุกโหมด",
-  "zip": "tdcut-app-2.85.6.zip",
-  "sha256": "b816db3e53bae3fa41fa2a7bed247931de2acbd59ad286c0cebd7f03da5394fb",
-  "sig": "NO4Cp2+e2iX6HmVXzD2Fpw+OwXIW6Uo0y5v/7uT4+KpyugO7VoAbYQKNo+JMwBGYTaFOWyh1XNjKihFby0RwDA==",
-  "date": "2026-12-18",
+  "version": "2.85.7",
+  "notes": "ย่อให้กระชับ: ทำทุกคลิปในรายการต่อเนื่อง, ระดับฮุกพาดหัว, พาดหัวไม่มีพื้นหลัง (ขอบขาว/ดำ)",
+  "zip": "tdcut-app-2.85.7.zip",
+  "sha256": "2bc340bc2f0a71d783ae74affc629cdda79d4122b8223a05429ecfb6f0bf32ab",
+  "sig": "ZftflaUeAOCm4tV7dPj0GLJx0vhEQveXlsFeASvedgupevnm4J00K7xebku04tvXv+A4Zqmuxfy0qq/e5ieFDA==",
+  "date": "2026-12-19",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
 }
