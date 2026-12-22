@@ -1,9 +1,9 @@
 {
-  "version": "2.85.11",
-  "notes": "วางลิงก์สินค้า TikTok ในขั้นสร้างคลิป → ดึงชื่อ/ราคา/รูป ผูกตะกร้า ใส่รูปแทรกให้เอง · ดึงรูปจากตะกร้า · เลือกตำแหน่งพาดหัวเอง",
-  "zip": "tdcut-app-2.85.11.zip",
-  "sha256": "701905cb92eeca1b661b60a6f2eaec2354ecc5b9984c6e3a95b5e743fc55e321",
-  "sig": "wm4eXlBExyz8CYqO/XOk0i80Dl92DEHbpU3qomV3N0MHxZcCyzgMrGsA+T/gzdeoCKQqdXKP/XbLO4DSalRIAQ==",
+  "version": "2.85.12",
+  "notes": "แก้วางลิงก์/ข้อความใน Mac ไม่ได้: Cmd+V สำรอง · คลิกขวา→วาง · ปุ่มวางจากคลิปบอร์ด",
+  "zip": "tdcut-app-2.85.12.zip",
+  "sha256": "47100fb6b24b8c172c2cd7337e93d50405ad34a11636f05f40c56a52e8631401",
+  "sig": "3TnFwsuuSighnQi4iqSsdEpz7/aoCsBT1vMUOJPdz/iyM0mm4oT3s0RzQmpC1R5+6QzpnWYKUhhX/eoH6dhWCg==",
   "date": "2026-12-22",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
