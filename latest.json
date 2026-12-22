@@ -1,9 +1,9 @@
 {
-  "version": "2.85.12",
-  "notes": "แก้วางลิงก์/ข้อความใน Mac ไม่ได้: Cmd+V สำรอง · คลิกขวา→วาง · ปุ่มวางจากคลิปบอร์ด",
-  "zip": "tdcut-app-2.85.12.zip",
-  "sha256": "47100fb6b24b8c172c2cd7337e93d50405ad34a11636f05f40c56a52e8631401",
-  "sig": "3TnFwsuuSighnQi4iqSsdEpz7/aoCsBT1vMUOJPdz/iyM0mm4oT3s0RzQmpC1R5+6QzpnWYKUhhX/eoH6dhWCg==",
+  "version": "2.85.14",
+  "notes": "AI สร้างรูปประกอบตามเรื่องที่พูด (สิว/ผิวขาว) แทรกตรงคำพูด · เอฟเฟกต์เสียง",
+  "zip": "tdcut-app-2.85.14.zip",
+  "sha256": "07072bf9d2f85f190ce2dc613a7c607195bd2f9dc5f52643c69cceb993812207",
+  "sig": "82yPGqz4oWCt0JyU1gyjb80yid7fwPgc6Ms+ql9A/1DivzkWIk/qaDgkKYJGl7L3sbT4Qezb6SUhbnhht1NmAA==",
   "date": "2026-12-22",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
