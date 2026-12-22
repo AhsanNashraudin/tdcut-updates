@@ -1,9 +1,9 @@
 {
-  "version": "2.85.18",
-  "notes": "ลิงก์สั้น TikTok: เปิดใน Chrome แล้วอ่านเลขสินค้าให้เอง · บังคับโหลดตัวช่วยดึงสินค้ารุ่นใหม่ (ดึงรูปได้)",
-  "zip": "tdcut-app-2.85.18.zip",
-  "sha256": "968e00ff4585a844183d473e9d3a79d89c4377ecda3d68a009629ff2ecd9b8e8",
-  "sig": "P2X7EB0wZ6nmZwJhTE6H1mLUOPmhO0igZvm94uxxnDIpof5t1IYZebzaDsl5HXS3MUUp2hrgUL6r7E8JMqZyCA==",
+  "version": "2.85.19",
+  "notes": "ใส่โลโก้/ลายน้ำ เลือกตำแหน่ง ขนาด ความทึบ ลากวางเองได้",
+  "zip": "tdcut-app-2.85.19.zip",
+  "sha256": "20dba0c93dfb156a52fadac4e1e3b080e3c48f0ffb8e234a394252f932016ab8",
+  "sig": "wqokIkQK87k2V9s1Oe2BE8v+7zkqPI3hn0qWUXJoUEsJMc8TA3+hBb2ElXeJcYpwAxXa6nhmInOcWLEiD/2yBg==",
   "date": "2026-12-22",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
