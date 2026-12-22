@@ -1,9 +1,9 @@
 {
-  "version": "2.85.19",
-  "notes": "ใส่โลโก้/ลายน้ำ เลือกตำแหน่ง ขนาด ความทึบ ลากวางเองได้",
-  "zip": "tdcut-app-2.85.19.zip",
-  "sha256": "20dba0c93dfb156a52fadac4e1e3b080e3c48f0ffb8e234a394252f932016ab8",
-  "sig": "wqokIkQK87k2V9s1Oe2BE8v+7zkqPI3hn0qWUXJoUEsJMc8TA3+hBb2ElXeJcYpwAxXa6nhmInOcWLEiD/2yBg==",
+  "version": "2.86.0",
+  "notes": "เพิ่มโพสต์ Facebook Reel/Story + ตั้งเวลา (ต้องติดตั้งตัวติดตั้งรุ่น 2.86.0 ถึงจะใช้งานได้) · ปรับปรุงอื่นๆ",
+  "zip": "tdcut-app-2.86.0.zip",
+  "sha256": "a8ea46e0353e915025e703b4bf2eaf5c3a47d5eee3eba9445c08d9586635c768",
+  "sig": "UIYXKQh2D25GATRxD/spYYiWlDYgZjgaRlP7RoSIrdZdKXCVLM5PMs7UiBGcp+ZcH+wPDSbbNHaL+j9qi2hgBQ==",
   "date": "2026-12-22",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
