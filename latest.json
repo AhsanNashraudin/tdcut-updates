@@ -1,9 +1,9 @@
 {
-  "version": "2.85.14",
-  "notes": "AI สร้างรูปประกอบตามเรื่องที่พูด (สิว/ผิวขาว) แทรกตรงคำพูด · เอฟเฟกต์เสียง",
-  "zip": "tdcut-app-2.85.14.zip",
-  "sha256": "07072bf9d2f85f190ce2dc613a7c607195bd2f9dc5f52643c69cceb993812207",
-  "sig": "82yPGqz4oWCt0JyU1gyjb80yid7fwPgc6Ms+ql9A/1DivzkWIk/qaDgkKYJGl7L3sbT4Qezb6SUhbnhht1NmAA==",
+  "version": "2.85.15",
+  "notes": "แก้รูปประกอบ AI: ค้นรุ่นสร้างรูปจาก key อัตโนมัติ · ผูกรูปกับวลีตรงๆ · แสดงสาเหตุใน log",
+  "zip": "tdcut-app-2.85.15.zip",
+  "sha256": "ab0cbbb035fd63da39f7030f7b4bf4389c1b2ca00b70ef5d3808c6ef94e7b992",
+  "sig": "xU7mPFYhZwFjFEQAHMNjK4cbIh2kRqbIAG8N0PWfX5CpksGXcfvvCWJ4BWZOKzvuNx/AxYvl9PqUUt+kUrlKCw==",
   "date": "2026-12-22",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
