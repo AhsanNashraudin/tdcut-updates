@@ -1,9 +1,9 @@
 {
-  "version": "2.86.0",
-  "notes": "เพิ่มโพสต์ Facebook Reel/Story + ตั้งเวลา (ต้องติดตั้งตัวติดตั้งรุ่น 2.86.0 ถึงจะใช้งานได้) · ปรับปรุงอื่นๆ",
-  "zip": "tdcut-app-2.86.0.zip",
-  "sha256": "a8ea46e0353e915025e703b4bf2eaf5c3a47d5eee3eba9445c08d9586635c768",
-  "sig": "UIYXKQh2D25GATRxD/spYYiWlDYgZjgaRlP7RoSIrdZdKXCVLM5PMs7UiBGcp+ZcH+wPDSbbNHaL+j9qi2hgBQ==",
+  "version": "2.86.1",
+  "notes": "โพสต์ Facebook Reel/Story + ตั้งเวลา (ต้องลงตัวติดตั้ง 2.86.1 ครั้งเดียว หลังจากนั้นแก้ไขผ่านอัปเดตได้)",
+  "zip": "tdcut-app-2.86.1.zip",
+  "sha256": "65b6219b6e1cc05296f56623f6a0e9fbaa9f35bc075da55e2cef43e6354d8eb3",
+  "sig": "OoI303eSzd4TsiSWxbKJobr0r1+qf7buRD+8SEk2aJXUL3vwpsozXUY0SbLNTtMju7PXR9A1cvq/dYEzeVFjCg==",
   "date": "2026-12-22",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
