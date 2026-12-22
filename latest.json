@@ -1,9 +1,9 @@
 {
-  "version": "2.85.15",
-  "notes": "แก้รูปประกอบ AI: ค้นรุ่นสร้างรูปจาก key อัตโนมัติ · ผูกรูปกับวลีตรงๆ · แสดงสาเหตุใน log",
-  "zip": "tdcut-app-2.85.15.zip",
-  "sha256": "ab0cbbb035fd63da39f7030f7b4bf4389c1b2ca00b70ef5d3808c6ef94e7b992",
-  "sig": "xU7mPFYhZwFjFEQAHMNjK4cbIh2kRqbIAG8N0PWfX5CpksGXcfvvCWJ4BWZOKzvuNx/AxYvl9PqUUt+kUrlKCw==",
+  "version": "2.85.17",
+  "notes": "ปุ่ม 'วางลิงก์ + ดึงเลย' (อ่านคลิปบอร์ดผ่านตัวแอป Mac) · แก้ซับซ้อนเป็นเงา",
+  "zip": "tdcut-app-2.85.17.zip",
+  "sha256": "db23ef3416a58627d1b821fbcfd0ebd0dd5f34bdeb403ea8d232c615f6f5fab5",
+  "sig": "Hn2mMD42f07MD9t+c5xzs8aepn4qn3XIjF6SWa2QOQ/Itc6IJ7jdM2xM2k1Zd2AzXIFj72o2e9ejEYh6U/rGCw==",
   "date": "2026-12-22",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
