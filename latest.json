@@ -1,10 +1,10 @@
 {
-  "version": "2.85.8",
-  "notes": "แจ้งสถานะคีย์ชัดเจน (ฟรี/เสียเงิน) เมื่อติดโควต้า และแก้ข้อความไม่ให้เขียนว่าโควต้าฟรีเสมอ",
-  "zip": "tdcut-app-2.85.8.zip",
-  "sha256": "b96cec1b55571ac16fa858ad4045b706957d15e457465645b2dc3ae8f75c0834",
-  "sig": "FrJLmLcIdARBFeSAzt1ALqJPUdwUj9DcyP9njM/7CLTDhLrVyJhiLEcMSnjGazWe5XqOmJtQy8A2ckvgCdnvCQ==",
-  "date": "2026-12-21",
+  "version": "2.85.11",
+  "notes": "วางลิงก์สินค้า TikTok ในขั้นสร้างคลิป → ดึงชื่อ/ราคา/รูป ผูกตะกร้า ใส่รูปแทรกให้เอง · ดึงรูปจากตะกร้า · เลือกตำแหน่งพาดหัวเอง",
+  "zip": "tdcut-app-2.85.11.zip",
+  "sha256": "701905cb92eeca1b661b60a6f2eaec2354ecc5b9984c6e3a95b5e743fc55e321",
+  "sig": "wm4eXlBExyz8CYqO/XOk0i80Dl92DEHbpU3qomV3N0MHxZcCyzgMrGsA+T/gzdeoCKQqdXKP/XbLO4DSalRIAQ==",
+  "date": "2026-12-22",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
 }
