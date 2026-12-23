@@ -1,10 +1,10 @@
 {
-  "version": "2.86.1",
-  "notes": "โพสต์ Facebook Reel/Story + ตั้งเวลา (ต้องลงตัวติดตั้ง 2.86.1 ครั้งเดียว หลังจากนั้นแก้ไขผ่านอัปเดตได้)",
-  "zip": "tdcut-app-2.86.1.zip",
-  "sha256": "65b6219b6e1cc05296f56623f6a0e9fbaa9f35bc075da55e2cef43e6354d8eb3",
-  "sig": "OoI303eSzd4TsiSWxbKJobr0r1+qf7buRD+8SEk2aJXUL3vwpsozXUY0SbLNTtMju7PXR9A1cvq/dYEzeVFjCg==",
-  "date": "2026-12-22",
+  "version": "2.86.2",
+  "notes": "แก้ตัดจากคลิปที่มีคนพูด: ไม่ให้ได้คลิปซ้ำที่ต่างแค่พาดหัว (ตัดเวอร์ชันซ้ำ + ให้ AI จัดชุดใหม่ที่ต่างจริงมาแทน)",
+  "zip": "tdcut-app-2.86.2.zip",
+  "sha256": "f16dd476fbea32fa1ae987b549ccd65aa9d1e922f96002d76728f5f28007d1d7",
+  "sig": "AwAkikpOdhOfTCNUwB2epXDGCF5Eppuz503V3Bu37exYHzAuj54PqRCDXrJtB5pofe+vs7TQftTBj62G80JTDw==",
+  "date": "2026-12-23",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
 }
