@@ -1,10 +1,10 @@
 {
-  "version": "2.86.2",
-  "notes": "แก้ตัดจากคลิปที่มีคนพูด: ไม่ให้ได้คลิปซ้ำที่ต่างแค่พาดหัว (ตัดเวอร์ชันซ้ำ + ให้ AI จัดชุดใหม่ที่ต่างจริงมาแทน)",
-  "zip": "tdcut-app-2.86.2.zip",
-  "sha256": "f16dd476fbea32fa1ae987b549ccd65aa9d1e922f96002d76728f5f28007d1d7",
-  "sig": "AwAkikpOdhOfTCNUwB2epXDGCF5Eppuz503V3Bu37exYHzAuj54PqRCDXrJtB5pofe+vs7TQftTBj62G80JTDw==",
-  "date": "2026-12-23",
+  "version": "2.86.3",
+  "notes": "ซับอยู่กึ่งกลางจอ + ลากซับซ้าย-ขวาได้ · ซับตัดจังหวะตามช่วงเว้นของเสียงพูดจริง + ตัวเลือกปรับซับเร็ว/ช้า",
+  "zip": "tdcut-app-2.86.3.zip",
+  "sha256": "5ca48481b100ab691877dd949b45e129d84b4f5f7adb7483af11b6d38a5a8f0d",
+  "sig": "5SwyJHcWGJu+l5cwGPM/ung9vUPCwsNIf2373SJ5XLXUCnY+1zJqV+UwOBd8aQM43sUDCC7U7GcPsdyilEiuDA==",
+  "date": "2026-12-24",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
 }
