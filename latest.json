@@ -1,9 +1,9 @@
 {
-  "version": "2.86.3",
-  "notes": "ซับอยู่กึ่งกลางจอ + ลากซับซ้าย-ขวาได้ · ซับตัดจังหวะตามช่วงเว้นของเสียงพูดจริง + ตัวเลือกปรับซับเร็ว/ช้า",
-  "zip": "tdcut-app-2.86.3.zip",
-  "sha256": "5ca48481b100ab691877dd949b45e129d84b4f5f7adb7483af11b6d38a5a8f0d",
-  "sig": "5SwyJHcWGJu+l5cwGPM/ung9vUPCwsNIf2373SJ5XLXUCnY+1zJqV+UwOBd8aQM43sUDCC7U7GcPsdyilEiuDA==",
+  "version": "2.86.4",
+  "notes": "ตัดจากคนพูด: ความยาวคลิปได้ตามที่ตั้งจริง (เดิมตั้งยาวแต่ได้สั้น)",
+  "zip": "tdcut-app-2.86.4.zip",
+  "sha256": "4264489a176ebb15b0de13cdc13579d6ddbd46f835db5c02cc2c025710c51901",
+  "sig": "rrIQU0CRJuQopgkIcecjRa5Ve8UjQUF0FHRmwnjjg0SSaGwqMTGKNy3GQcJxTj9oUH0FD6tcILHoPWbXqzfACA==",
   "date": "2026-12-24",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
