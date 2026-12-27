@@ -1,10 +1,10 @@
 {
-  "version": "2.86.5",
-  "notes": "ความยาวคลิปตรงตามที่ตั้ง: เก็บจังหวะเว้นพูดไว้เมื่อเนื้อเสียงสั้นกว่าที่กำหนด",
-  "zip": "tdcut-app-2.86.5.zip",
-  "sha256": "1357d3aad6d61e445698d2075348f87706cc00df73894ef1a8f7f886b9f4487e",
-  "sig": "N+mIJyrog8atk3s6A2Y3NehBJ2b3nhhPX+8sqCtDIPYYtXbiI/DGumnyocTPG/5k2Potcji2ih5xm00gmPtvAQ==",
-  "date": "2026-12-24",
+  "version": "2.86.6",
+  "notes": "ตัดจากคนพูด: รวมหลายคลิป เรียงประโยคจากทุกคลิปด้วยกันได้ + ปรับเสียงแต่ละคลิปให้ดังใกล้กัน",
+  "zip": "tdcut-app-2.86.6.zip",
+  "sha256": "96fe9b64801d98c2234797b56adc81fff590fa08f6d1a8539d7bb3f1a50ab8c7",
+  "sig": "cimoXSgypQtMlnxNYm4erJxT5Uuo90sGFo96wjgKjyuRSZIdFZgtqVT3TlaSW6N4Cfbf/PUK0SiX3xggQVUrBQ==",
+  "date": "2026-12-27",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
 }
