@@ -1,10 +1,10 @@
 {
-  "version": "2.86.6",
-  "notes": "ตัดจากคนพูด: รวมหลายคลิป เรียงประโยคจากทุกคลิปด้วยกันได้ + ปรับเสียงแต่ละคลิปให้ดังใกล้กัน",
-  "zip": "tdcut-app-2.86.6.zip",
-  "sha256": "96fe9b64801d98c2234797b56adc81fff590fa08f6d1a8539d7bb3f1a50ab8c7",
-  "sig": "cimoXSgypQtMlnxNYm4erJxT5Uuo90sGFo96wjgKjyuRSZIdFZgtqVT3TlaSW6N4Cfbf/PUK0SiX3xggQVUrBQ==",
-  "date": "2026-12-27",
+  "version": "2.86.7",
+  "notes": "แก้คลิปซ้ำ: แต่ละคลิปใช้ประโยคคนละชุด + จำประโยคที่เคยใช้ข้ามรอบ + ตั้งระดับความซ้ำได้",
+  "zip": "tdcut-app-2.86.7.zip",
+  "sha256": "0f2658aa65429ade41d58939c680bd8bd9f97e75ab37c5b56cb0e777e5e663f9",
+  "sig": "rToQrv0vFfOc5zwJCUmLa3XTBED7TO4Nsgd4DI39OJdY+gL6VS3eWDdmhGbEtEvqLUoHvVX9W2o2uCSnZWRfAQ==",
+  "date": "2026-12-28",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
 }
