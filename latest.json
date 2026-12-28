@@ -1,9 +1,9 @@
 {
-  "version": "2.86.8",
-  "notes": "แก้คลิปซ้ำที่เนื้อหา: พูดเรื่องเดิมหลายรอบไม่ถูกแยกเป็นหลายคลิปอีก + โหมดเล่าเรื่องแต่ละคลิปคนละประเด็น",
-  "zip": "tdcut-app-2.86.8.zip",
-  "sha256": "5bbfaa4d585fffbb09a35b67ecff86f99a7008f5326ece925d00aee8adeb5438",
-  "sig": "FPHa6XCo/rHyPMz4TQPAsQYhpcSFPRksSz7+kl+XMBynIVeoD3wDB5BV0RptJMn/ETDWRRXlpEfz8irL9krUBQ==",
+  "version": "2.86.9",
+  "notes": "ได้คลิปครบจำนวนที่สั่ง: เลือกประโยคที่ซ้ำน้อยที่สุดแทนการลดจำนวนคลิป",
+  "zip": "tdcut-app-2.86.9.zip",
+  "sha256": "2a4de50b23a4f2cea1e19259a5e6368438992386c9b0d0484a2c77170f150905",
+  "sig": "ZNW3719rXnUdyGRCtHMTTbTwIEtKmy/E0nrydB1+D8hxJg7Z+VVGjv74liqftA3f6ye7dPxubCZ2Hz5AK1mTDA==",
   "date": "2026-12-28",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
