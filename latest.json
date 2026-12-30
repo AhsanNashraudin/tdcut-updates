@@ -1,9 +1,9 @@
 {
-  "version": "2.86.13",
-  "notes": "นำคลิปจากเครื่องเข้าคลังได้ · Facebook: ส่งคลิปเองไม่เด้งเลือกไฟล์ + ตั้งเวลาใน Facebook",
-  "zip": "tdcut-app-2.86.13.zip",
-  "sha256": "3440b245dbac023c6bd3c459abbeea0d29b81dae5f63cdbea1b6a94a6efb6b11",
-  "sig": "KOgt6qGk9z1B7eCw4+LnX+vOZH/6aeoP7QQ6k9+H5at9gJ+h+1Tn1jNRjZQyeglURcz7702xAsexIdxNSqvsBA==",
+  "version": "2.86.15",
+  "notes": "เพิ่มชื่อช่อง/ชื่อร้านคู่กับโลโก้ เลือกสี ฟอนต์ ขนาด ตำแหน่งได้ + แถบเวลาสีของช่อง · แก้ช่องตั้งเวลาโพสต์ Facebook ให้เห็นชัด",
+  "zip": "tdcut-app-2.86.15.zip",
+  "sha256": "680edfa89d4355d3fff21c74e0b49641056c4215929dd474703715fc5f04393b",
+  "sig": "nQW+hofNmHVELvo2gzke3sn5+qPi30viYA+smHzLwvs4nLbVaQuh3H/+TgmWA4864V+HcalWnkW+O6HegcebDQ==",
   "date": "2026-12-30",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
