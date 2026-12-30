@@ -1,9 +1,9 @@
 {
-  "version": "2.86.10",
-  "notes": "ปุ่ม Facebook ข้าง TikTok: จัดการบัญชี ล็อกอิน ID เพจ",
-  "zip": "tdcut-app-2.86.10.zip",
-  "sha256": "f7396afa81eea6a1ef779970c50b197e541a497f4d2e3e34b9230308992fa857",
-  "sig": "spF3DDuBkNmJ1NJ7Q5x6HldX2ZWHyyNsaizTXuazJ66zQ/G0Qo496yFHq8zCGOei3PVxUMmjzIQZl2t6WxzzDA==",
+  "version": "2.86.11",
+  "notes": "Facebook: ปุ่มดาวน์โหลดตัวติดตั้งในโปรแกรม",
+  "zip": "tdcut-app-2.86.11.zip",
+  "sha256": "edba966664906d62ddcb4fb7f5f430f276334a7724e544f667fc5d3ff629d025",
+  "sig": "vds+L4IKXY0ZrNoyvRVofkRJASf32y9tibaO/i2x483jXuSg1HhtbPXQyFDGUZyo4Ya8Zc2EAGT3KfW2AMfFCw==",
   "date": "2026-12-30",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
