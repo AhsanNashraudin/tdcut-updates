@@ -1,9 +1,9 @@
 {
-  "version": "2.86.11",
-  "notes": "Facebook: ปุ่มดาวน์โหลดตัวติดตั้งในโปรแกรม",
-  "zip": "tdcut-app-2.86.11.zip",
-  "sha256": "edba966664906d62ddcb4fb7f5f430f276334a7724e544f667fc5d3ff629d025",
-  "sig": "vds+L4IKXY0ZrNoyvRVofkRJASf32y9tibaO/i2x483jXuSg1HhtbPXQyFDGUZyo4Ya8Zc2EAGT3KfW2AMfFCw==",
+  "version": "2.86.13",
+  "notes": "นำคลิปจากเครื่องเข้าคลังได้ · Facebook: ส่งคลิปเองไม่เด้งเลือกไฟล์ + ตั้งเวลาใน Facebook",
+  "zip": "tdcut-app-2.86.13.zip",
+  "sha256": "3440b245dbac023c6bd3c459abbeea0d29b81dae5f63cdbea1b6a94a6efb6b11",
+  "sig": "KOgt6qGk9z1B7eCw4+LnX+vOZH/6aeoP7QQ6k9+H5at9gJ+h+1Tn1jNRjZQyeglURcz7702xAsexIdxNSqvsBA==",
   "date": "2026-12-30",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
