@@ -1,10 +1,10 @@
 {
-  "version": "2.86.9",
-  "notes": "ได้คลิปครบจำนวนที่สั่ง: เลือกประโยคที่ซ้ำน้อยที่สุดแทนการลดจำนวนคลิป",
-  "zip": "tdcut-app-2.86.9.zip",
-  "sha256": "2a4de50b23a4f2cea1e19259a5e6368438992386c9b0d0484a2c77170f150905",
-  "sig": "ZNW3719rXnUdyGRCtHMTTbTwIEtKmy/E0nrydB1+D8hxJg7Z+VVGjv74liqftA3f6ye7dPxubCZ2Hz5AK1mTDA==",
-  "date": "2026-12-28",
+  "version": "2.86.10",
+  "notes": "ปุ่ม Facebook ข้าง TikTok: จัดการบัญชี ล็อกอิน ID เพจ",
+  "zip": "tdcut-app-2.86.10.zip",
+  "sha256": "f7396afa81eea6a1ef779970c50b197e541a497f4d2e3e34b9230308992fa857",
+  "sig": "spF3DDuBkNmJ1NJ7Q5x6HldX2ZWHyyNsaizTXuazJ66zQ/G0Qo496yFHq8zCGOei3PVxUMmjzIQZl2t6WxzzDA==",
+  "date": "2026-12-30",
   "minShell": "2.62.0",
   "installer": "https://github.com/AhsanNashraudin/tdcut-updates/releases/latest"
 }
